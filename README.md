@@ -1,5 +1,3 @@
-This project is a simple multi-threaded client/server application built in Java.
+Ce projet implémente un serveur TCP multi-thread en Java capable de gérer plusieurs clients simultanément. 
 
-It allows multiple clients to connect to a single server simultaneously.
-
-Each connected client receives a personalized welcome message and stays connected until the session is closed.
+Le serveur offre un service de calculatrice distribué utilisant la communication par objets.
